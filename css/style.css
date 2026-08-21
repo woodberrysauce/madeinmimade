@@ -18,6 +18,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 2px);
 }
 
 body {
@@ -175,8 +176,9 @@ button {
 
 .hero {
   position: relative;
-  min-height: calc(114vh - var(--header-height));
+  min-height: calc(100vh - var(--header-height));
   overflow: hidden;
+  padding-bottom: 5%;
   border-right: 2px solid var(--border);
   border-bottom: 2px solid var(--border);
   border-left: 2px solid var(--border);
@@ -192,8 +194,8 @@ button {
   color: rgba(0, 0, 0, 0.075);
   font-size: clamp(9rem, 21vw, 20rem);
   font-weight: 900;
-  letter-spacing: -0.09em;
-  line-height: 0.84;
+  letter-spacing: -0.02em;
+  line-height: 0.82;
   pointer-events: none;
   text-align: right;
 }
