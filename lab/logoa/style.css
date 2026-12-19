@@ -1,0 +1,19 @@
+body{margin:0;background:#fefefe;color:#1d1d2a;font:14px system-ui;display:grid;grid-template-rows:1fr auto;min-height:100dvh}
+main{display:grid;place-items:center}
+main svg{width:min(86vw,70vh,680px);height:auto;visibility:hidden}
+section{justify-self:center;width:min(80vw,410px);padding:18px 24px;margin-bottom:5vh;border:1px solid #ecebea;border-radius:24px;background:white;box-shadow:0 8px 36px #2020200c}
+.track,.controls,button{display:flex;align-items:center;justify-content:center;gap:12px}
+.track{font:12px monospace;color:#656571;margin-bottom:14px}
+input{flex:1;min-width:0;accent-color:#cd5a24;cursor:pointer}
+button,select{font:inherit;color:inherit;background:transparent;border:none;border-radius:24px;height:42px;padding:0 10px;cursor:pointer;gap:6px}
+button svg{width:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+button:hover,select{background:#f6f5f4}
+#play{width:44px;height:44px;background:#1d1d2a;color:white}
+#play svg{stroke-width:3}
+[aria-pressed=true]{color:#b24516;background:#fff0e8}
+@media(max-width:390px){.controls{gap:2px}}
+#panelToggle{position:fixed;left:16px;bottom:16px;border:1px solid #e6e5e4;background:#fff;color:#555561}
+#panelToggle:hover{background:#f5f4f2}
+#panelToggle[aria-expanded=false]{opacity:.45}
+#panelToggle[aria-expanded=false]:hover{opacity:1}
+@media(max-width:630px){section{margin-bottom:70px}}
